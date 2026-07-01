@@ -1,1 +1,22 @@
 "Hola Mundo. Este es un texto creado desde la Consola de comandos para Github"  
+
+
+C:\Users\lcarrillo\Curso Git>git init
+Initialized empty Git repository in C:/Users/lcarrillo/Curso Git/.git/
+
+C:\Users\lcarrillo\Curso Git>git add .
+
+C:\Users\lcarrillo\Curso Git>git commint -m "Incio de trabajo desde la consola del sistema"
+git: 'commint' is not a git command. See 'git --help'.
+
+The most similar command is
+        commit
+
+C:\Users\lcarrillo\Curso Git>git commit -m "Inicio de trabajo desde la consola del sistema"
+[master (root-commit) 7a513e1] Inicio de trabajo desde la consola del sistema
+ 1 file changed, 1 insertion(+)
+ create mode 100644 archivoConsola.txt
+
+C:\Users\lcarrillo\Curso Git>git remote add origin https://github.com/LuisCarrilloLBitFit/Curso_Git.git
+
+C:\Users\lcarrillo\Curso Git>
